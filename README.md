@@ -46,5 +46,5 @@ I'm **OKOtohime**.
 ---
 
 <p align="center">
-  <i>KO stands for Kanpukuguu Otohime, an character in <a href="https://en.touhouwiki.net/wiki/Marine_Benefit">Touhou Kaikeidou ~ Marine Benefit</a>.</i>
+  <i>OKO stands for Omniverse Kanpukuguu Otohime, an character in <a href="https://en.touhouwiki.net/wiki/Marine_Benefit">Touhou Kaikeidou ~ Marine Benefit</a>.</i>
 </p>
